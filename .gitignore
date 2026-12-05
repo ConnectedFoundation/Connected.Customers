@@ -84,6 +84,8 @@ StyleCopReport.xml
 *.rsp
 # but not Directory.Build.rsp, as it configures directory-level build defaults
 !Directory.Build.rsp
+# ...except a generated one: it holds machine-local paths and must never be committed.
+Directory.Build.rsp
 *.sbr
 *.tlb
 *.tli
